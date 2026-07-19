@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Pegasus Soluções | Inteligência que Protege</title>
+<meta name="description" content="Integradora de segurança eletrônica e automação para condomínios e empresas. CFTV com IA, portaria remota, controle de acesso e conectividade — projetados sob medida, com suporte técnico contínuo." />
+
+<!-- Fonts: distinctive display (Chakra Petch, tech/HUD feel) + refined body (Manrope) -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+<!-- Tailwind CSS (CDN build) -->
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: {
+            950: '#03060d',
+            900: '#060b17',
+            800: '#0a1220',
+            700: '#101b30',
+            600: '#182642',
+          },
+          signal: {
+            400: '#5eead4',
+            300: '#7dfbe8',
+          },
+          cyan: {
+            450: '#22d3ee',
+          },
+        },
+        fontFamily: {
+          display: ['"Chakra Petch"', 'sans-serif'],
+          body: ['"Manrope"', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  body { background-color: #03060d; }
+
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, rgba(94, 234, 212, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(94, 234, 212, 0.06) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+
+  .hero-glow {
+    background:
+      radial-gradient(60% 50% at 78% 12%, rgba(34, 211, 238, 0.18), transparent 60%),
+      radial-gradient(40% 40% at 8% 85%, rgba(94, 234, 212, 0.10), transparent 60%);
+  }
+
+  .text-glow { text-shadow: 0 0 40px rgba(34, 211, 238, 0.35); }
+
+  .corner-frame { position: relative; }
+  .corner-frame::before,
+  .corner-frame::after {
+    content: '';
+    position: absolute;
+    width: 18px;
+    height: 18px;
+    border-color: #5eead4;
+    opacity: 0.7;
+  }
+  .corner-frame::before {
+    top: -1px; left: -1px;
+    border-top: 2px solid; border-left: 2px solid;
+  }
+  .corner-frame::after {
+    bottom: -1px; right: -1px;
+    border-bottom: 2px solid; border-right: 2px solid;
+  }
+
+  @keyframes marquee {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+  .marquee-track {
+    animation: marquee 32s linear infinite;
+  }
+
+  ::selection { background: #22d3ee; color: #03060d; }
+</style>
+</head>
+
+<body class="font-body bg-navy-950 text-slate-200 antialiased">
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+<header class="fixed top-0 inset-x-0 z-50 border-b border-white/5 bg-navy-950/80 backdrop-blur-md">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
+
+    <!-- Logo -->
+    <a href="#hero" class="flex items-center gap-2.5 shrink-0">
+      <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17 2 L30 7.5 V16 C30 24 24.5 29.5 17 32 C9.5 29.5 4 24 4 16 V7.5 Z" stroke="#5eead4" stroke-width="1.6"/>
+        <path d="M13 12 C13 9.5 15 8 17 8" stroke="#f8fafc" stroke-width="1.4" stroke-linecap="round"/>
+        <circle cx="12" cy="14.5" r="1.1" fill="#f8fafc"/>
+        <path d="M17 9 h6 M17 13 h5 M17 17 h4" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="flex flex-col leading-none">
+        <span class="font-display font-bold tracking-wide text-lg text-white">PEGASUS</span>
+        <span class="font-display text-[9px] tracking-[0.25em] text-signal-400">INTELIGÊNCIA QUE PROTEGE</span>
+      </span>
+    </a>
+
+    <!-- Desktop nav -->
+    <nav class="hidden lg:flex items-center gap-9 font-display text-sm tracking-wide text-slate-300">
+      <a href="#hero" class="hover:text-signal-400 transition-colors">Início</a>
+      <a href="quem-somos.html" class="hover:text-signal-400 transition-colors">Quem Somos</a>
+      <a href="#solucoes" class="hover:text-signal-400 transition-colors">Serviços</a>
+      <a href="blog.html" class="hover:text-signal-400 transition-colors">Blog</a>
+      <a href="#contato" class="hover:text-signal-400 transition-colors">Contato</a>
+    </nav>
+
+    <!-- Desktop CTA -->
+    <div class="hidden lg:flex items-center gap-5">
+      <a href="tel:+5522999236336" class="flex items-center gap-2 text-sm text-slate-300 hover:text-signal-400 transition-colors">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="font-display">(22) 99923-6336</span>
+      </a>
+      <a href="https://wa.me/5522999236336?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20com%20a%20Pegasus%20Solu%C3%A7%C3%B5es."
+         class="font-display text-sm font-semibold tracking-wide bg-signal-400 text-navy-950 px-5 py-2.5 rounded-sm hover:bg-cyan-450 transition-colors">
+        Faça um Orçamento
+      </a>
+    </div>
+
+    <!-- Mobile toggle -->
+    <button id="menu-toggle" aria-label="Abrir menu" class="lg:hidden text-slate-200">
+      <svg id="icon-open" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg id="icon-close" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="hidden"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <!-- Mobile nav panel -->
+  <div id="mobile-menu" class="hidden lg:hidden border-t border-white/5 bg-navy-950 px-6 py-6 font-display text-base">
+    <nav class="flex flex-col gap-5 text-slate-300">
+      <a href="#hero" class="hover:text-signal-400">Início</a>
+      <a href="quem-somos.html" class="hover:text-signal-400">Quem Somos</a>
+      <a href="#solucoes" class="hover:text-signal-400">Serviços</a>
+      <a href="blog.html" class="hover:text-signal-400">Blog</a>
+      <a href="#contato" class="hover:text-signal-400">Contato</a>
+    </nav>
+    <div class="mt-6 flex flex-col gap-4">
+      <a href="tel:+5522999236336" class="flex items-center gap-2 text-slate-300">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        (22) 99923-6336
+      </a>
+      <a href="https://wa.me/5522999236336" class="text-center bg-signal-400 text-navy-950 font-semibold px-5 py-3 rounded-sm">
+        Faça um Orçamento
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- =========================================================
+     HERO
+========================================================= -->
+<section id="hero" class="relative overflow-hidden pt-40 pb-28 lg:pt-52 lg:pb-36 min-h-[94vh] flex items-center">
+  <video class="absolute inset-0 h-full w-full object-cover" autoplay muted loop playsinline poster="assets/images/hero.png">
+    <source src="assets/videos/hero.mp4" type="video/mp4" />
+  </video>
+  <div class="absolute inset-0 bg-grid opacity-40 pointer-events-none"></div>
+  <div class="absolute inset-0 hero-glow pointer-events-none"></div>
+  <div class="absolute inset-0 bg-gradient-to-b from-navy-950/55 via-navy-950/70 to-navy-950 pointer-events-none"></div>
+  <div class="absolute inset-0 bg-gradient-to-r from-navy-950/40 via-transparent to-transparent pointer-events-none"></div>
+
+  <div class="relative mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <span class="inline-flex items-center gap-2 rounded-full border border-signal-400/30 bg-signal-400/5 px-4 py-1.5 font-display text-xs tracking-[0.2em] text-signal-400">
+        INTEGRADORA DE SEGURANÇA ELETRÔNICA &amp; AUTOMAÇÃO
+      </span>
+
+      <h1 class="mt-7 font-display font-bold uppercase leading-[0.98] text-5xl sm:text-6xl lg:text-[5.2rem] text-white">
+        Segurança <span class="text-signal-400 text-glow">Inteligente</span><br />
+        para Condomínios<br class="hidden sm:block" /> e Empresas
+      </h1>
+
+      <p class="mt-8 max-w-xl text-lg leading-relaxed text-slate-400">
+        Falha na portaria, câmera que não gravou no momento certo, equipamento ultrapassado dois anos depois da compra: o custo de uma segurança mal planejada nunca aparece na cotação — aparece no boletim de ocorrência. A Pegasus projeta, implanta e opera sua arquitetura de segurança, com diagnóstico técnico, suporte contínuo e tecnologia que nunca fica obsoleta.
+      </p>
+
+      <div class="mt-10 flex flex-wrap items-center gap-4">
+        <a href="https://wa.me/5522999236336?text=Ol%C3%A1%2C%20gostaria%20de%20falar%20com%20um%20especialista%20da%20Pegasus."
+           class="font-display font-semibold tracking-wide bg-signal-400 text-navy-950 px-7 py-3.5 rounded-sm hover:bg-cyan-450 transition-colors">
+          Fale com um Especialista
+        </a>
+        <a href="#solucoes"
+           class="font-display font-semibold tracking-wide border border-white/15 text-white px-7 py-3.5 rounded-sm hover:border-signal-400/60 hover:text-signal-400 transition-colors">
+          Saiba Mais
+        </a>
+      </div>
+
+      <div class="mt-14 flex flex-wrap items-center gap-x-8 gap-y-3 text-sm text-slate-500">
+        <span class="flex items-center gap-1.5">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="#facc15"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.6 1.7 6.9L12 17l-6.3 3.7 1.7-6.9L2 8.2l7.1-.6z"/></svg>
+          <span class="text-slate-300 font-semibold">5.0</span> avaliação dos clientes
+        </span>
+        <span class="h-1 w-1 rounded-full bg-slate-700 hidden sm:block"></span>
+        <span>Condomínios · Empresas · Residências</span>
+        <span class="h-1 w-1 rounded-full bg-slate-700 hidden sm:block"></span>
+        <span>Suporte técnico contínuo</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Marquee strip -->
+<div class="relative border-y border-white/5 bg-navy-900 py-4 overflow-hidden">
+  <div class="flex whitespace-nowrap marquee-track font-display text-sm tracking-[0.3em] text-slate-600">
+    <span class="mx-6">CFTV INTELIGENTE</span><span class="mx-6 text-signal-400/40">◆</span>
+    <span class="mx-6">PORTARIA REMOTA</span><span class="mx-6 text-signal-400/40">◆</span>
+    <span class="mx-6">CONTROLE DE ACESSO</span><span class="mx-6 text-signal-400/40">◆</span>
+    <span class="mx-6">CONECTIVIDADE</span><span class="mx-6 text-signal-400/40">◆</span>
+    <span class="mx-6">PROTEÇÃO PERIMETRAL</span><span class="mx-6 text-signal-400/40">◆</span>
+    <span class="mx-6">COMUNICAÇÃO INTEGRADA</span><span class="mx-6 text-signal-400/40">◆</span>
+    <!-- duplicate for seamless loop -->
+    <span class="mx-6">CFTV INTELIGENTE</span><span class="mx-6 text-signal-400/40">◆</span>
+    <span class="mx-6">PORTARIA REMOTA</span><span class="mx-6 text-signal-400/40">◆</span>
+    <span class="mx-6">CONTROLE DE ACESSO</span><span class="mx-6 text-signal-400/40">◆</span>
+    <span class="mx-6">CONECTIVIDADE</span><span class="mx-6 text-signal-400/40">◆</span>
+    <span class="mx-6">PROTEÇÃO PERIMETRAL</span><span class="mx-6 text-signal-400/40">◆</span>
+    <span class="mx-6">COMUNICAÇÃO INTEGRADA</span><span class="mx-6 text-signal-400/40">◆</span>
+  </div>
+</div>
+
+<!-- =========================================================
+     PROVA SOCIAL
+========================================================= -->
+<section class="bg-navy-950 py-20 lg:py-28">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-[auto,1fr] lg:items-center">
+
+      <div class="corner-frame border border-white/10 bg-navy-900 px-10 py-8 text-center">
+        <div class="flex justify-center gap-1">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.6 1.7 6.9L12 17l-6.3 3.7 1.7-6.9L2 8.2l7.1-.6z"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.6 1.7 6.9L12 17l-6.3 3.7 1.7-6.9L2 8.2l7.1-.6z"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.6 1.7 6.9L12 17l-6.3 3.7 1.7-6.9L2 8.2l7.1-.6z"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.6 1.7 6.9L12 17l-6.3 3.7 1.7-6.9L2 8.2l7.1-.6z"/></svg>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="#facc15"><path d="M12 2l2.9 6.6 7.1.6-5.4 4.6 1.7 6.9L12 17l-6.3 3.7 1.7-6.9L2 8.2l7.1-.6z"/></svg>
+        </div>
+        <p class="mt-3 font-display font-bold text-5xl text-white">5.0</p>
+        <p class="mt-1 font-display text-xs tracking-[0.2em] text-slate-500">AVALIAÇÃO DOS CLIENTES</p>
+      </div>
+
+      <div>
+        <span class="font-display text-xs tracking-[0.25em] text-signal-400">PROVA SOCIAL</span>
+        <h2 class="mt-4 font-display font-bold uppercase text-3xl sm:text-4xl text-white leading-tight">
+          Confiança que se mede em estrelas — e em zero surpresas.
+        </h2>
+        <p class="mt-5 max-w-2xl text-slate-400 leading-relaxed">
+          Síndicos, administradoras e empresários avaliam a Pegasus com nota máxima. Não por promessas em reunião de venda — por operação, documentação técnica e suporte que continuam existindo depois que o contrato é assinado.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     SOLUÇÕES EM DESTAQUE
+========================================================= -->
+<section id="solucoes" class="bg-navy-900 py-24 lg:py-32 border-y border-white/5">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+
+    <div class="max-w-2xl">
+      <span class="font-display text-xs tracking-[0.25em] text-signal-400">SOLUÇÕES EM DESTAQUE</span>
+      <h2 class="mt-4 font-display font-bold uppercase text-3xl sm:text-4xl text-white leading-tight">
+        Um ecossistema de segurança. Não uma lista de produtos.
+      </h2>
+      <p class="mt-5 text-slate-400 leading-relaxed">
+        Cada solução é projetada para conversar com as demais — portaria, câmeras, acesso e rede operando como um único sistema, não como equipamentos isolados.
+      </p>
+    </div>
+
+    <div class="mt-16 grid gap-px bg-white/5 sm:grid-cols-2 lg:grid-cols-3 border border-white/5">
+
+      <!-- Card: Portaria Remota -->
+      <article class="group bg-navy-900 hover:bg-navy-800 transition-colors">
+        <div class="relative aspect-video overflow-hidden bg-navy-800">
+          <video class="lazy-video h-full w-full object-cover" muted loop playsinline preload="none" poster="assets/images/portaria-remota.png" data-src="assets/videos/portaria-remota.mp4"></video>
+          <div class="absolute inset-0 bg-gradient-to-t from-navy-900 via-navy-900/10 to-transparent"></div>
+        </div>
+        <div class="p-8">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.6" class="mb-5"><path d="M3 21h18M5 21V7l7-4 7 4v14M9 21v-6h6v6M9 11h.01M15 11h.01M9 14h.01M15 14h.01"/></svg>
+          <h3 class="font-display font-semibold text-lg text-white">Portaria Remota Inteligente</h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-400">Segurança contínua 24h, sem falha humana e com redução real de custo operacional frente à portaria presencial.</p>
+          <a href="servicos.html#portaria-remota" class="mt-5 inline-flex items-center gap-1.5 font-display text-sm text-signal-400 group-hover:gap-2.5 transition-all">Saiba mais <span>→</span></a>
+        </div>
+      </article>
+
+      <!-- Card: CFTV Inteligente -->
+      <article class="group bg-navy-900 hover:bg-navy-800 transition-colors">
+        <div class="relative aspect-video overflow-hidden bg-navy-800">
+          <video class="lazy-video h-full w-full object-cover" muted loop playsinline preload="none" poster="assets/images/vigilancia.png" data-src="assets/videos/vigilancia.mp4"></video>
+          <div class="absolute inset-0 bg-gradient-to-t from-navy-900 via-navy-900/10 to-transparent"></div>
+        </div>
+        <div class="p-8">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.6" class="mb-5"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+          <h3 class="font-display font-semibold text-lg text-white">CFTV Inteligente com IA</h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-400">Câmeras de alta performance com analíticos de vídeo que detectam riscos antes que virem prejuízo.</p>
+          <a href="servicos.html#cftv" class="mt-5 inline-flex items-center gap-1.5 font-display text-sm text-signal-400 group-hover:gap-2.5 transition-all">Saiba mais <span>→</span></a>
+        </div>
+      </article>
+
+      <!-- Card: Controle de Acesso -->
+      <article class="group bg-navy-900 hover:bg-navy-800 transition-colors">
+        <div class="relative aspect-video overflow-hidden bg-navy-800">
+          <video class="lazy-video h-full w-full object-cover" muted loop playsinline preload="none" poster="assets/images/controle-acesso.png" data-src="assets/videos/controle-acesso.mp4"></video>
+          <div class="absolute inset-0 bg-gradient-to-t from-navy-900 via-navy-900/10 to-transparent"></div>
+        </div>
+        <div class="p-8">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.6" class="mb-5"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          <h3 class="font-display font-semibold text-lg text-white">Controle de Acesso</h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-400">Cancelas, catracas, motores e automatizadores integrados como a primeira linha de defesa do seu espaço.</p>
+          <a href="servicos.html#controle-acesso" class="mt-5 inline-flex items-center gap-1.5 font-display text-sm text-signal-400 group-hover:gap-2.5 transition-all">Saiba mais <span>→</span></a>
+        </div>
+      </article>
+
+      <!-- Card: Conectividade -->
+      <article class="group bg-navy-900 hover:bg-navy-800 transition-colors">
+        <div class="relative aspect-video overflow-hidden bg-navy-800">
+          <video class="lazy-video h-full w-full object-cover" muted loop playsinline preload="none" poster="assets/images/conectividade.png" data-src="assets/videos/conectividade.mp4"></video>
+          <div class="absolute inset-0 bg-gradient-to-t from-navy-900 via-navy-900/10 to-transparent"></div>
+        </div>
+        <div class="p-8">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.6" class="mb-5"><path d="M5 13a10 10 0 0 1 14 0M8.5 16.5a5 5 0 0 1 7 0"/><circle cx="12" cy="20" r="1" fill="#5eead4" stroke="none"/><path d="M1.5 9.5a15 15 0 0 1 21 0"/></svg>
+          <h3 class="font-display font-semibold text-lg text-white">Conectividade</h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-400">Wi-Fi residencial e corporativo, rede cabeada e rádios outdoor com estabilidade de padrão profissional.</p>
+          <a href="servicos.html#conectividade" class="mt-5 inline-flex items-center gap-1.5 font-display text-sm text-signal-400 group-hover:gap-2.5 transition-all">Saiba mais <span>→</span></a>
+        </div>
+      </article>
+
+      <!-- Card: Comunicação Integrada -->
+      <article class="group bg-navy-900 hover:bg-navy-800 transition-colors">
+        <div class="relative aspect-video overflow-hidden bg-navy-800 bg-grid flex items-center justify-center">
+          <div class="absolute inset-0 hero-glow opacity-60"></div>
+          <svg width="46" height="46" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.3" class="relative opacity-70"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        </div>
+        <div class="p-8">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.6" class="mb-5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <h3 class="font-display font-semibold text-lg text-white">Comunicação Integrada</h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-400">Interfones, videoporteiros e PABX IP / em nuvem reunidos em um único ecossistema de atendimento.</p>
+          <a href="servicos.html#comunicacao" class="mt-5 inline-flex items-center gap-1.5 font-display text-sm text-signal-400 group-hover:gap-2.5 transition-all">Saiba mais <span>→</span></a>
+        </div>
+      </article>
+
+      <!-- Card: Proteção Perimetral -->
+      <article class="group bg-navy-900 hover:bg-navy-800 transition-colors">
+        <div class="relative aspect-video overflow-hidden bg-navy-800">
+          <video class="lazy-video h-full w-full object-cover" muted loop playsinline preload="none" poster="assets/images/protecao-perimetral.png" data-src="assets/videos/protecao-perimetral.mp4"></video>
+          <div class="absolute inset-0 bg-gradient-to-t from-navy-900 via-navy-900/10 to-transparent"></div>
+        </div>
+        <div class="p-8">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.6" class="mb-5"><path d="M12 2l8 4v6c0 5-3.4 8.7-8 10-4.6-1.3-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg>
+          <h3 class="font-display font-semibold text-lg text-white">Proteção Perimetral</h3>
+          <p class="mt-3 text-sm leading-relaxed text-slate-400">Alarme, cerca elétrica, concertina e lança perfurante para dissuadir a invasão antes de precisar reagir a ela.</p>
+          <a href="servicos.html#perimetral" class="mt-5 inline-flex items-center gap-1.5 font-display text-sm text-signal-400 group-hover:gap-2.5 transition-all">Saiba mais <span>→</span></a>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     VANTAGENS DO MODELO DE LOCAÇÃO
+========================================================= -->
+<section id="vantagens" class="relative bg-navy-950 py-24 lg:py-32 overflow-hidden">
+  <div class="absolute -top-40 right-0 h-96 w-96 rounded-full bg-signal-400/5 blur-3xl pointer-events-none"></div>
+
+  <div class="relative mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
+      <div class="max-w-2xl">
+        <span class="font-display text-xs tracking-[0.25em] text-signal-400">MODELO DE ASSINATURA</span>
+        <h2 class="mt-4 font-display font-bold uppercase text-3xl sm:text-4xl text-white leading-tight">
+          Assinar tecnologia é mais inteligente do que comprar equipamento.
+        </h2>
+        <p class="mt-5 text-slate-400 leading-relaxed">
+          Comprar um sistema de segurança é congelar sua proteção no padrão tecnológico do dia da compra — e pagar sozinho, dois ou três anos depois, a conta da obsolescência. A Pegasus trabalha majoritariamente com assinatura e locação: você investe em proteção contínua, não em um ativo que se deprecia sozinho na sala técnica.
+        </p>
+      </div>
+
+      <div class="corner-frame relative aspect-[4/3] overflow-hidden border border-white/10">
+        <video class="lazy-video h-full w-full object-cover" muted loop playsinline preload="none" poster="assets/images/vantagens.png" data-src="assets/videos/vantagens.mp4"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/50 via-transparent to-transparent"></div>
+      </div>
+    </div>
+
+    <div class="mt-16 grid gap-6 lg:grid-cols-2">
+
+      <!-- Compra avulsa -->
+      <div class="border border-white/10 bg-navy-900 p-8 lg:p-10">
+        <h3 class="font-display font-semibold text-sm tracking-[0.15em] text-slate-500">COMPRA AVULSA DE EQUIPAMENTO</h3>
+        <ul class="mt-7 space-y-4">
+          <li class="flex items-start gap-3 text-slate-400">
+            <svg class="mt-0.5 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f87171" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            Alto investimento inicial concentrado
+          </li>
+          <li class="flex items-start gap-3 text-slate-400">
+            <svg class="mt-0.5 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f87171" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            Equipamento obsoleto em poucos anos
+          </li>
+          <li class="flex items-start gap-3 text-slate-400">
+            <svg class="mt-0.5 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f87171" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            Manutenção e reposição por conta própria
+          </li>
+          <li class="flex items-start gap-3 text-slate-400">
+            <svg class="mt-0.5 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f87171" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            Suporte técnico avulso, sem prioridade
+          </li>
+          <li class="flex items-start gap-3 text-slate-400">
+            <svg class="mt-0.5 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#f87171" stroke-width="2"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            Custo de upgrade não previsto em orçamento
+          </li>
+        </ul>
+      </div>
+
+      <!-- Assinatura Pegasus -->
+      <div class="corner-frame border border-signal-400/40 bg-navy-900 p-8 lg:p-10">
+        <h3 class="font-display font-semibold text-sm tracking-[0.15em] text-signal-400">ASSINATURA / LOCAÇÃO PEGASUS</h3>
+        <ul class="mt-7 space-y-4">
+          <li class="flex items-start gap-3 text-slate-200">
+            <svg class="mt-0.5 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            Sem grande desembolso inicial
+          </li>
+          <li class="flex items-start gap-3 text-slate-200">
+            <svg class="mt-0.5 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            Atualização tecnológica contínua
+          </li>
+          <li class="flex items-start gap-3 text-slate-200">
+            <svg class="mt-0.5 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            Manutenção preventiva inclusa no contrato
+          </li>
+          <li class="flex items-start gap-3 text-slate-200">
+            <svg class="mt-0.5 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            Suporte técnico ágil e dedicado
+          </li>
+          <li class="flex items-start gap-3 text-slate-200">
+            <svg class="mt-0.5 shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="2"><path d="M20 6L9 17l-5-5"/></svg>
+            Custo mensal previsível e transparente
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CTA FINAL
+========================================================= -->
+<section id="contato" class="bg-navy-900 border-y border-white/5 py-20">
+  <div class="mx-auto max-w-5xl px-6 lg:px-8 text-center">
+    <h2 class="font-display font-bold uppercase text-3xl sm:text-4xl text-white leading-tight">
+      Pronto para parar de reagir e começar a prevenir?
+    </h2>
+    <p class="mt-5 text-slate-400 max-w-2xl mx-auto leading-relaxed">
+      Fale com um especialista Pegasus e receba um diagnóstico técnico do seu condomínio ou empresa — sem pacote pronto, sem letras miúdas.
+    </p>
+    <div class="mt-9 flex flex-wrap justify-center gap-4">
+      <a href="https://wa.me/5522999236336?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20com%20a%20Pegasus%20Solu%C3%A7%C3%B5es."
+         class="font-display font-semibold tracking-wide bg-signal-400 text-navy-950 px-8 py-4 rounded-sm hover:bg-cyan-450 transition-colors">
+        Solicitar Orçamento
+      </a>
+      <a href="tel:+5522999236336"
+         class="font-display font-semibold tracking-wide border border-white/15 text-white px-8 py-4 rounded-sm hover:border-signal-400/60 hover:text-signal-400 transition-colors">
+        (22) 99923-6336
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+<footer class="bg-navy-950 pt-20 pb-10">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-[1.3fr,1fr,1fr,1.2fr]">
+
+      <!-- Brand -->
+      <div>
+        <div class="flex items-center gap-2.5">
+          <svg width="30" height="30" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17 2 L30 7.5 V16 C30 24 24.5 29.5 17 32 C9.5 29.5 4 24 4 16 V7.5 Z" stroke="#5eead4" stroke-width="1.6"/>
+            <path d="M13 12 C13 9.5 15 8 17 8" stroke="#f8fafc" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M17 9 h6 M17 13 h5 M17 17 h4" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <span class="font-display font-bold text-lg text-white">PEGASUS</span>
+        </div>
+        <p class="mt-4 text-sm text-slate-500 max-w-xs leading-relaxed">
+          Integradora de segurança eletrônica e automação para condomínios, empresas e residências. Inteligência que protege.
+        </p>
+        <a href="https://instagram.com/pegasus.tecnologias" class="mt-5 inline-flex items-center gap-2 text-sm text-slate-400 hover:text-signal-400 transition-colors">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          @pegasus.tecnologias
+        </a>
+      </div>
+
+      <!-- Menu -->
+      <div>
+        <h4 class="font-display text-xs tracking-[0.2em] text-slate-500">MENU</h4>
+        <ul class="mt-5 space-y-3 text-sm text-slate-400">
+          <li><a href="#hero" class="hover:text-signal-400 transition-colors">Início</a></li>
+          <li><a href="quem-somos.html" class="hover:text-signal-400 transition-colors">Quem Somos</a></li>
+          <li><a href="#solucoes" class="hover:text-signal-400 transition-colors">Serviços</a></li>
+          <li><a href="blog.html" class="hover:text-signal-400 transition-colors">Blog</a></li>
+          <li><a href="#contato" class="hover:text-signal-400 transition-colors">Contato</a></li>
+        </ul>
+      </div>
+
+      <!-- Serviços -->
+      <div>
+        <h4 class="font-display text-xs tracking-[0.2em] text-slate-500">SERVIÇOS</h4>
+        <ul class="mt-5 space-y-3 text-sm text-slate-400">
+          <li><a href="servicos.html#conectividade" class="hover:text-signal-400 transition-colors">Conectividade</a></li>
+          <li><a href="servicos.html#comunicacao" class="hover:text-signal-400 transition-colors">Comunicação Integrada</a></li>
+          <li><a href="servicos.html#cftv" class="hover:text-signal-400 transition-colors">Vigilância e Monitoramento</a></li>
+          <li><a href="servicos.html#controle-acesso" class="hover:text-signal-400 transition-colors">Controle de Acesso</a></li>
+          <li><a href="servicos.html#portaria-remota" class="hover:text-signal-400 transition-colors">Portaria e Gestão</a></li>
+          <li><a href="servicos.html#perimetral" class="hover:text-signal-400 transition-colors">Proteção Perimetral</a></li>
+        </ul>
+      </div>
+
+      <!-- Contato -->
+      <div>
+        <h4 class="font-display text-xs tracking-[0.2em] text-slate-500">CONTATO</h4>
+        <ul class="mt-5 space-y-4 text-sm text-slate-400">
+          <li class="flex items-start gap-2.5">
+            <svg class="mt-0.5 shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Av. José Bento Ribeiro Dantas, 187 — Vila Luiza, Armação dos Búzios/RJ
+          </li>
+          <li class="flex items-center gap-2.5">
+            <svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+5522999236336" class="hover:text-signal-400 transition-colors">(22) 99923-6336</a>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.8"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+            <a href="mailto:contato@solucoespegasus.com.br" class="hover:text-signal-400 transition-colors">contato@solucoespegasus.com.br</a>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>
+            <a href="https://www.solucoespegasus.com.br" class="hover:text-signal-400 transition-colors">www.solucoespegasus.com.br</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-16 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-white/5 pt-8 text-xs text-slate-600">
+      <p>© 2026 Pegasus Soluções. Todos os direitos reservados.</p>
+      <p class="font-display tracking-[0.15em] text-slate-600">INTELIGÊNCIA QUE PROTEGE</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const iconOpen = document.getElementById('icon-open');
+  const iconClose = document.getElementById('icon-close');
+
+  menuToggle.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+    iconOpen.classList.toggle('hidden');
+    iconClose.classList.toggle('hidden');
+  });
+
+  // Lazy-load & lazy-play background videos: only fetch/play once a card scrolls into view.
+  const lazyVideos = document.querySelectorAll('video.lazy-video');
+  const videoObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      const video = entry.target;
+      if (entry.isIntersecting) {
+        if (!video.src && video.dataset.src) {
+          const source = document.createElement('source');
+          source.src = video.dataset.src;
+          source.type = 'video/mp4';
+          video.appendChild(source);
+          video.load();
+        }
+        video.play().catch(() => {});
+      } else {
+        video.pause();
+      }
+    });
+  }, { rootMargin: '200px 0px', threshold: 0.15 });
+
+  lazyVideos.forEach((video) => videoObserver.observe(video));
+</script>
+
+</body>
+</html>

@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Serviços | Pegasus Soluções</title>
+<meta name="description" content="Conectividade, comunicação integrada, vigilância com IA, controle de acesso, portaria remota e proteção perimetral — soluções de segurança sob medida da Pegasus." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: { 950: '#03060d', 900: '#060b17', 800: '#0a1220', 700: '#101b30', 600: '#182642' },
+          signal: { 400: '#5eead4', 300: '#7dfbe8' },
+          cyan: { 450: '#22d3ee' },
+        },
+        fontFamily: {
+          display: ['"Chakra Petch"', 'sans-serif'],
+          body: ['"Manrope"', 'sans-serif'],
+        },
+      },
+    },
+  };
+</script>
+
+<style>
+  body { background-color: #03060d; }
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, rgba(94, 234, 212, 0.06) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(94, 234, 212, 0.06) 1px, transparent 1px);
+    background-size: 44px 44px;
+  }
+  .hero-glow {
+    background:
+      radial-gradient(60% 50% at 78% 12%, rgba(34, 211, 238, 0.18), transparent 60%),
+      radial-gradient(40% 40% at 8% 85%, rgba(94, 234, 212, 0.10), transparent 60%);
+  }
+  .corner-frame { position: relative; }
+  .corner-frame::before, .corner-frame::after {
+    content: ''; position: absolute; width: 18px; height: 18px; border-color: #5eead4; opacity: 0.7;
+  }
+  .corner-frame::before { top: -1px; left: -1px; border-top: 2px solid; border-left: 2px solid; }
+  .corner-frame::after { bottom: -1px; right: -1px; border-bottom: 2px solid; border-right: 2px solid; }
+  ::selection { background: #22d3ee; color: #03060d; }
+  .subnav::-webkit-scrollbar { display: none; }
+  .subnav { scrollbar-width: none; }
+</style>
+</head>
+
+<body class="font-body bg-navy-950 text-slate-200 antialiased">
+
+<!-- =========================================================
+     HEADER
+========================================================= -->
+<header class="fixed top-0 inset-x-0 z-50 border-b border-white/5 bg-navy-950/80 backdrop-blur-md">
+  <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
+    <a href="index.html#hero" class="flex items-center gap-2.5 shrink-0">
+      <svg width="34" height="34" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <path d="M17 2 L30 7.5 V16 C30 24 24.5 29.5 17 32 C9.5 29.5 4 24 4 16 V7.5 Z" stroke="#5eead4" stroke-width="1.6"/>
+        <path d="M13 12 C13 9.5 15 8 17 8" stroke="#f8fafc" stroke-width="1.4" stroke-linecap="round"/>
+        <circle cx="12" cy="14.5" r="1.1" fill="#f8fafc"/>
+        <path d="M17 9 h6 M17 13 h5 M17 17 h4" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/>
+      </svg>
+      <span class="flex flex-col leading-none">
+        <span class="font-display font-bold tracking-wide text-lg text-white">PEGASUS</span>
+        <span class="font-display text-[9px] tracking-[0.25em] text-signal-400">INTELIGÊNCIA QUE PROTEGE</span>
+      </span>
+    </a>
+
+    <nav class="hidden lg:flex items-center gap-9 font-display text-sm tracking-wide text-slate-300">
+      <a href="index.html#hero" class="hover:text-signal-400 transition-colors">Início</a>
+      <a href="quem-somos.html" class="hover:text-signal-400 transition-colors">Quem Somos</a>
+      <a href="servicos.html" class="text-signal-400">Serviços</a>
+      <a href="blog.html" class="hover:text-signal-400 transition-colors">Blog</a>
+      <a href="index.html#contato" class="hover:text-signal-400 transition-colors">Contato</a>
+    </nav>
+
+    <div class="hidden lg:flex items-center gap-5">
+      <a href="tel:+5522999236336" class="flex items-center gap-2 text-sm text-slate-300 hover:text-signal-400 transition-colors">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="font-display">(22) 99923-6336</span>
+      </a>
+      <a href="https://wa.me/5522999236336?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20com%20a%20Pegasus%20Solu%C3%A7%C3%B5es."
+         class="font-display text-sm font-semibold tracking-wide bg-signal-400 text-navy-950 px-5 py-2.5 rounded-sm hover:bg-cyan-450 transition-colors">
+        Faça um Orçamento
+      </a>
+    </div>
+
+    <button id="menu-toggle" aria-label="Abrir menu" class="lg:hidden text-slate-200">
+      <svg id="icon-open" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      <svg id="icon-close" width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="hidden"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+
+  <div id="mobile-menu" class="hidden lg:hidden border-t border-white/5 bg-navy-950 px-6 py-6 font-display text-base">
+    <nav class="flex flex-col gap-5 text-slate-300">
+      <a href="index.html#hero" class="hover:text-signal-400">Início</a>
+      <a href="quem-somos.html" class="hover:text-signal-400">Quem Somos</a>
+      <a href="servicos.html" class="text-signal-400">Serviços</a>
+      <a href="blog.html" class="hover:text-signal-400">Blog</a>
+      <a href="index.html#contato" class="hover:text-signal-400">Contato</a>
+    </nav>
+    <div class="mt-6 flex flex-col gap-4">
+      <a href="tel:+5522999236336" class="flex items-center gap-2 text-slate-300">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        (22) 99923-6336
+      </a>
+      <a href="https://wa.me/5522999236336" class="text-center bg-signal-400 text-navy-950 font-semibold px-5 py-3 rounded-sm">
+        Faça um Orçamento
+      </a>
+    </div>
+  </div>
+</header>
+
+<main>
+
+<!-- =========================================================
+     BANNER
+========================================================= -->
+<section class="relative overflow-hidden bg-grid hero-glow pt-40 pb-20 lg:pt-52 lg:pb-24">
+  <div class="absolute inset-0 bg-gradient-to-b from-navy-950/0 via-navy-950/40 to-navy-950 pointer-events-none"></div>
+  <div class="relative mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="max-w-3xl">
+      <span class="font-display text-xs tracking-[0.25em] text-signal-400">SERVIÇOS</span>
+      <h1 class="mt-5 font-display font-bold uppercase leading-[1.02] text-4xl sm:text-5xl lg:text-6xl text-white">
+        Um ecossistema completo de segurança inteligente.
+      </h1>
+      <p class="mt-7 max-w-xl text-lg leading-relaxed text-slate-400">
+        Seis frentes que funcionam como um único sistema — não como equipamentos isolados. Cada uma projetada, implantada e operada pela Pegasus, com suporte técnico contínuo.
+      </p>
+    </div>
+  </div>
+
+  <!-- Sub-nav -->
+  <div class="subnav relative mt-14 flex gap-3 overflow-x-auto px-6 lg:px-8 pb-1">
+    <a href="#conectividade" class="shrink-0 font-display text-xs tracking-[0.1em] uppercase border border-white/15 text-slate-300 px-4 py-2 hover:border-signal-400/60 hover:text-signal-400 transition-colors">Conectividade</a>
+    <a href="#comunicacao" class="shrink-0 font-display text-xs tracking-[0.1em] uppercase border border-white/15 text-slate-300 px-4 py-2 hover:border-signal-400/60 hover:text-signal-400 transition-colors">Comunicação Integrada</a>
+    <a href="#cftv" class="shrink-0 font-display text-xs tracking-[0.1em] uppercase border border-white/15 text-slate-300 px-4 py-2 hover:border-signal-400/60 hover:text-signal-400 transition-colors">Vigilância e Monitoramento</a>
+    <a href="#controle-acesso" class="shrink-0 font-display text-xs tracking-[0.1em] uppercase border border-white/15 text-slate-300 px-4 py-2 hover:border-signal-400/60 hover:text-signal-400 transition-colors">Controle de Acesso</a>
+    <a href="#portaria-remota" class="shrink-0 font-display text-xs tracking-[0.1em] uppercase border border-white/15 text-slate-300 px-4 py-2 hover:border-signal-400/60 hover:text-signal-400 transition-colors">Portaria e Gestão</a>
+    <a href="#perimetral" class="shrink-0 font-display text-xs tracking-[0.1em] uppercase border border-white/15 text-slate-300 px-4 py-2 hover:border-signal-400/60 hover:text-signal-400 transition-colors">Proteção Perimetral</a>
+  </div>
+</section>
+
+<!-- =========================================================
+     01 CONECTIVIDADE
+========================================================= -->
+<section id="conectividade" class="bg-navy-900 border-y border-white/5 py-24 lg:py-32 scroll-mt-24">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
+      <div class="corner-frame relative aspect-[4/3] overflow-hidden border border-white/10 lg:order-2">
+        <video class="lazy-video h-full w-full object-cover" muted loop playsinline preload="none" poster="assets/images/conectividade.png" data-src="assets/videos/conectividade.mp4"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/40 to-transparent"></div>
+      </div>
+      <div class="lg:order-1">
+        <span class="font-display text-xs tracking-[0.25em] text-signal-400">01 / SERVIÇOS</span>
+        <h2 class="mt-4 font-display font-bold uppercase text-3xl sm:text-4xl text-white leading-tight">Conectividade</h2>
+        <p class="mt-5 text-slate-400 leading-relaxed">Toda tecnologia de segurança depende de uma rede que não falha. Projetamos a espinha dorsal de conectividade do seu condomínio ou empresa — do Wi-Fi ao rádio ponto a ponto — para que portaria, câmeras e automação nunca fiquem sem sinal.</p>
+      </div>
+    </div>
+
+    <div class="mt-14 grid gap-px bg-white/5 sm:grid-cols-2 lg:grid-cols-4 border border-white/5">
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Wi-Fi Residencial Inteligente</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Cobertura perfeita em todos os cômodos, sem pontos cegos, com 100% da velocidade contratada chegando onde você está.</p>
+      </div>
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Wi-Fi Corporativo de Alta Performance</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Rede cativa para visitantes, priorização de banda para portaria e câmeras, e controle total de acesso.</p>
+      </div>
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Infraestrutura de Rede Cabeada</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">A base física que sustenta CFTV, telefonia IP e automação com latência ultrabaixa e zero interferência.</p>
+      </div>
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Rádios Outdoor Ponto-a-Ponto</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Conectividade wireless de longo alcance para guaritas, estacionamentos e áreas onde o cabeamento não é viável.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     02 COMUNICAÇÃO INTEGRADA
+========================================================= -->
+<section id="comunicacao" class="bg-navy-950 py-24 lg:py-32 scroll-mt-24">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
+      <div class="relative aspect-[4/3] overflow-hidden border border-white/10 bg-navy-900 bg-grid flex items-center justify-center">
+        <div class="absolute inset-0 hero-glow opacity-60"></div>
+        <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.3" class="relative opacity-70"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+      </div>
+      <div>
+        <span class="font-display text-xs tracking-[0.25em] text-signal-400">02 / SERVIÇOS</span>
+        <h2 class="mt-4 font-display font-bold uppercase text-3xl sm:text-4xl text-white leading-tight">Comunicação Integrada</h2>
+        <p class="mt-5 text-slate-400 leading-relaxed">Interfones, videoporteiros e telefonia reunidos em um único ecossistema — para que a portaria responda em segundos, de qualquer lugar.</p>
+      </div>
+    </div>
+
+    <div class="mt-14 grid gap-px bg-white/5 sm:grid-cols-3 border border-white/5">
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Interfones e Videoporteiros</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Atenda visitantes pelo celular, registre chamadas e integre com fechaduras eletrônicas — portaria física ou 100% remota.</p>
+      </div>
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">PABX IP</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Chamadas internas gratuitas, ramais integrados a computadores e redução imediata de custo com telefonia.</p>
+      </div>
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">PABX em Nuvem</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Zero equipamento físico, ramais ilimitados, URA e relatórios profissionais — mobilidade total para a equipe.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     03 VIGILÂNCIA E MONITORAMENTO
+========================================================= -->
+<section id="cftv" class="bg-navy-900 border-y border-white/5 py-24 lg:py-32 scroll-mt-24">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
+      <div class="corner-frame relative aspect-[4/3] overflow-hidden border border-white/10 lg:order-2">
+        <video class="lazy-video h-full w-full object-cover" muted loop playsinline preload="none" poster="assets/images/vigilancia.png" data-src="assets/videos/vigilancia.mp4"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/40 to-transparent"></div>
+      </div>
+      <div class="lg:order-1">
+        <span class="font-display text-xs tracking-[0.25em] text-signal-400">03 / SERVIÇOS</span>
+        <h2 class="mt-4 font-display font-bold uppercase text-3xl sm:text-4xl text-white leading-tight">Vigilância e Monitoramento</h2>
+        <p class="mt-5 text-slate-400 leading-relaxed">Câmeras que não apenas gravam — analisam. Nosso CFTV com inteligência artificial antecipa riscos antes que virem prejuízo.</p>
+      </div>
+    </div>
+
+    <div class="mt-14 grid gap-px bg-white/5 sm:grid-cols-2 border border-white/5">
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Câmeras IP de Alta Performance</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Imagens Full HD a 4K, gravação em nuvem ou local, com estabilidade de rede profissional.</p>
+      </div>
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Monitoramento Inteligente com IA</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Reconhecimento de placas, contagem de pessoas, detecção de invasão de perímetro e alertas automáticos em tempo real.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     04 CONTROLE DE ACESSO
+========================================================= -->
+<section id="controle-acesso" class="bg-navy-950 py-24 lg:py-32 scroll-mt-24">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
+      <div class="corner-frame relative aspect-[4/3] overflow-hidden border border-white/10">
+        <video class="lazy-video h-full w-full object-cover" muted loop playsinline preload="none" poster="assets/images/controle-acesso.png" data-src="assets/videos/controle-acesso.mp4"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/40 to-transparent"></div>
+      </div>
+      <div>
+        <span class="font-display text-xs tracking-[0.25em] text-signal-400">04 / SERVIÇOS</span>
+        <h2 class="mt-4 font-display font-bold uppercase text-3xl sm:text-4xl text-white leading-tight">Controle de Acesso</h2>
+        <p class="mt-5 text-slate-400 leading-relaxed">A primeira barreira física de proteção — determinando com precisão quem entra e quem sai, sem comprometer a fluidez do dia a dia.</p>
+      </div>
+    </div>
+
+    <div class="mt-14 grid gap-px bg-white/5 sm:grid-cols-2 lg:grid-cols-4 border border-white/5">
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Cancelas Automáticas</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Controle de veículos com precisão milimétrica, integrável a leitura de placas (LPR) e tags RFID.</p>
+      </div>
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Motores para Portões</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Alto torque, operação silenciosa e baixa manutenção para o uso intenso de condomínios e empresas.</p>
+      </div>
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Catracas de Acesso</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Biometria, QR Code, RFID ou facial — registro completo do fluxo de pessoas, com estrutura anti-vandalismo.</p>
+      </div>
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Automatizadores de Porta</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Abertura automática e fechamento seguro para entradas sociais, corporativas e ambientes premium.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     05 PORTARIA E GESTÃO
+========================================================= -->
+<section id="portaria-remota" class="bg-navy-900 border-y border-white/5 py-24 lg:py-32 scroll-mt-24">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
+      <div class="corner-frame relative aspect-[4/3] overflow-hidden border border-white/10 lg:order-2">
+        <video class="lazy-video h-full w-full object-cover" muted loop playsinline preload="none" poster="assets/images/portaria-remota.png" data-src="assets/videos/portaria-remota.mp4"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/40 to-transparent"></div>
+      </div>
+      <div class="lg:order-1">
+        <span class="font-display text-xs tracking-[0.25em] text-signal-400">05 / SERVIÇOS</span>
+        <h2 class="mt-4 font-display font-bold uppercase text-3xl sm:text-4xl text-white leading-tight">Portaria e Gestão</h2>
+        <p class="mt-5 text-slate-400 leading-relaxed">Segurança contínua, sem falha humana, com um custo operacional que faz sentido no orçamento do condomínio ou da empresa.</p>
+      </div>
+    </div>
+
+    <div class="mt-14 grid gap-px bg-white/5 sm:grid-cols-2 border border-white/5">
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Portaria Remota Inteligente</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Câmeras, controle de acesso e comunicação por áudio/vídeo em tempo real substituindo ou reforçando a portaria física 24h.</p>
+      </div>
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Ponto Digital Inteligente</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Controle de jornada em nuvem, banco de horas e relatórios em conformidade com a legislação — sem planilhas, sem retrabalho.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     06 PROTEÇÃO PERIMETRAL
+========================================================= -->
+<section id="perimetral" class="bg-navy-950 py-24 lg:py-32 scroll-mt-24">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-2 lg:items-center">
+      <div class="corner-frame relative aspect-[4/3] overflow-hidden border border-white/10">
+        <video class="lazy-video h-full w-full object-cover" muted loop playsinline preload="none" poster="assets/images/protecao-perimetral.png" data-src="assets/videos/protecao-perimetral.mp4"></video>
+        <div class="absolute inset-0 bg-gradient-to-t from-navy-950/40 to-transparent"></div>
+      </div>
+      <div>
+        <span class="font-display text-xs tracking-[0.25em] text-signal-400">06 / SERVIÇOS</span>
+        <h2 class="mt-4 font-display font-bold uppercase text-3xl sm:text-4xl text-white leading-tight">Proteção Perimetral</h2>
+        <p class="mt-5 text-slate-400 leading-relaxed">A dissuasão começa antes da invasão. Uma barreira perimetral bem projetada evita que o problema chegue até a portaria.</p>
+      </div>
+    </div>
+
+    <div class="mt-14 grid gap-px bg-white/5 sm:grid-cols-2 lg:grid-cols-4 border border-white/5">
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Sistema de Alarme</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Sensores estrategicamente instalados, com alertas sonoros e silenciosos para qualquer tentativa de acesso não autorizado.</p>
+      </div>
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Cerca Elétrica</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Choque não letal e dissuasivo, com disparo de alarme ao toque, corte ou violação — regulamentada e contínua.</p>
+      </div>
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Concertina</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Barreira física visível em aço de alta resistência, que expõe e desestimula qualquer tentativa de escalada.</p>
+      </div>
+      <div class="bg-navy-900 p-7">
+        <h3 class="font-display font-semibold text-white">Lança Perfurante</h3>
+        <p class="mt-2 text-sm leading-relaxed text-slate-400">Proteção perimetral máxima para muros, portões e grades em áreas de alto risco.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- =========================================================
+     CTA FINAL
+========================================================= -->
+<section id="contato" class="bg-navy-900 border-t border-white/5 py-20">
+  <div class="mx-auto max-w-5xl px-6 lg:px-8 text-center">
+    <h2 class="font-display font-bold uppercase text-3xl sm:text-4xl text-white leading-tight">
+      Não sabe por onde começar?
+    </h2>
+    <p class="mt-5 text-slate-400 max-w-2xl mx-auto leading-relaxed">
+      Fale com um especialista Pegasus e receba um diagnóstico técnico gratuito, com recomendação das frentes certas para o seu condomínio ou empresa.
+    </p>
+    <div class="mt-9 flex flex-wrap justify-center gap-4">
+      <a href="https://wa.me/5522999236336?text=Ol%C3%A1%2C%20gostaria%20de%20solicitar%20um%20or%C3%A7amento%20com%20a%20Pegasus%20Solu%C3%A7%C3%B5es."
+         class="font-display font-semibold tracking-wide bg-signal-400 text-navy-950 px-8 py-4 rounded-sm hover:bg-cyan-450 transition-colors">
+        Solicitar Orçamento
+      </a>
+      <a href="tel:+5522999236336"
+         class="font-display font-semibold tracking-wide border border-white/15 text-white px-8 py-4 rounded-sm hover:border-signal-400/60 hover:text-signal-400 transition-colors">
+        (22) 99923-6336
+      </a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+<footer class="bg-navy-950 pt-20 pb-10">
+  <div class="mx-auto max-w-7xl px-6 lg:px-8">
+    <div class="grid gap-12 lg:grid-cols-[1.3fr,1fr,1fr,1.2fr]">
+      <div>
+        <div class="flex items-center gap-2.5">
+          <svg width="30" height="30" viewBox="0 0 34 34" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M17 2 L30 7.5 V16 C30 24 24.5 29.5 17 32 C9.5 29.5 4 24 4 16 V7.5 Z" stroke="#5eead4" stroke-width="1.6"/>
+            <path d="M13 12 C13 9.5 15 8 17 8" stroke="#f8fafc" stroke-width="1.4" stroke-linecap="round"/>
+            <path d="M17 9 h6 M17 13 h5 M17 17 h4" stroke="#22d3ee" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+          <span class="font-display font-bold text-lg text-white">PEGASUS</span>
+        </div>
+        <p class="mt-4 text-sm text-slate-500 max-w-xs leading-relaxed">
+          Integradora de segurança eletrônica e automação para condomínios, empresas e residências. Inteligência que protege.
+        </p>
+        <a href="https://instagram.com/pegasus.tecnologias" class="mt-5 inline-flex items-center gap-2 text-sm text-slate-400 hover:text-signal-400 transition-colors">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+          @pegasus.tecnologias
+        </a>
+      </div>
+
+      <div>
+        <h4 class="font-display text-xs tracking-[0.2em] text-slate-500">MENU</h4>
+        <ul class="mt-5 space-y-3 text-sm text-slate-400">
+          <li><a href="index.html#hero" class="hover:text-signal-400 transition-colors">Início</a></li>
+          <li><a href="quem-somos.html" class="hover:text-signal-400 transition-colors">Quem Somos</a></li>
+          <li><a href="servicos.html" class="hover:text-signal-400 transition-colors">Serviços</a></li>
+          <li><a href="blog.html" class="hover:text-signal-400 transition-colors">Blog</a></li>
+          <li><a href="index.html#contato" class="hover:text-signal-400 transition-colors">Contato</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display text-xs tracking-[0.2em] text-slate-500">SERVIÇOS</h4>
+        <ul class="mt-5 space-y-3 text-sm text-slate-400">
+          <li><a href="servicos.html#conectividade" class="hover:text-signal-400 transition-colors">Conectividade</a></li>
+          <li><a href="servicos.html#comunicacao" class="hover:text-signal-400 transition-colors">Comunicação Integrada</a></li>
+          <li><a href="servicos.html#cftv" class="hover:text-signal-400 transition-colors">Vigilância e Monitoramento</a></li>
+          <li><a href="servicos.html#controle-acesso" class="hover:text-signal-400 transition-colors">Controle de Acesso</a></li>
+          <li><a href="servicos.html#portaria-remota" class="hover:text-signal-400 transition-colors">Portaria e Gestão</a></li>
+          <li><a href="servicos.html#perimetral" class="hover:text-signal-400 transition-colors">Proteção Perimetral</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4 class="font-display text-xs tracking-[0.2em] text-slate-500">CONTATO</h4>
+        <ul class="mt-5 space-y-4 text-sm text-slate-400">
+          <li class="flex items-start gap-2.5">
+            <svg class="mt-0.5 shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.8"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            Av. José Bento Ribeiro Dantas, 187 — Vila Luiza, Armação dos Búzios/RJ
+          </li>
+          <li class="flex items-center gap-2.5">
+            <svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.362 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.338 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <a href="tel:+5522999236336" class="hover:text-signal-400 transition-colors">(22) 99923-6336</a>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.8"><path d="M4 4h16v16H4z" opacity="0"/><path d="M22 6l-10 7L2 6"/><rect x="2" y="4" width="20" height="16" rx="2"/></svg>
+            <a href="mailto:contato@solucoespegasus.com.br" class="hover:text-signal-400 transition-colors">contato@solucoespegasus.com.br</a>
+          </li>
+          <li class="flex items-center gap-2.5">
+            <svg class="shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5eead4" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20 15 15 0 0 1 0-20z"/></svg>
+            <a href="https://www.solucoespegasus.com.br" class="hover:text-signal-400 transition-colors">www.solucoespegasus.com.br</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="mt-16 flex flex-col sm:flex-row items-center justify-between gap-4 border-t border-white/5 pt-8 text-xs text-slate-600">
+      <p>© 2026 Pegasus Soluções. Todos os direitos reservados.</p>
+      <p class="font-display tracking-[0.15em] text-slate-600">INTELIGÊNCIA QUE PROTEGE</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  const menuToggle = document.getElementById('menu-toggle');
+  const mobileMenu = document.getElementById('mobile-menu');
+  const iconOpen = document.getElementById('icon-open');
+  const iconClose = document.getElementById('icon-close');
+
+  menuToggle.addEventListener('click', () => {
+    mobileMenu.classList.toggle('hidden');
+    iconOpen.classList.toggle('hidden');
+    iconClose.classList.toggle('hidden');
+  });
+
+  const lazyVideos = document.querySelectorAll('video.lazy-video');
+  const videoObserver = new IntersectionObserver((entries) => {
+    entries.forEach((entry) => {
+      const video = entry.target;
+      if (entry.isIntersecting) {
+        if (!video.src && video.dataset.src) {
+          const source = document.createElement('source');
+          source.src = video.dataset.src;
+          source.type = 'video/mp4';
+          video.appendChild(source);
+          video.load();
+        }
+        video.play().catch(() => {});
+      } else {
+        video.pause();
+      }
+    });
+  }, { rootMargin: '200px 0px', threshold: 0.15 });
+
+  lazyVideos.forEach((video) => videoObserver.observe(video));
+</script>
+
+</body>
+</html>
